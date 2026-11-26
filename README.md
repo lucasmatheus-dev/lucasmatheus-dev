@@ -4,7 +4,7 @@
 
 📚 Master's student in Computer Engineering, focused on Computational Intelligence.  
 🎓 Bachelor's degree in Computer Engineering from the University of Pernambuco.  
-💻 Artificial Intelligence Engineer at WeSafer, developing Computer Vision solutions using Python.
+💻 Artificial Intelligence Engineer at Alvarez & Marsal, developing ML solutions.
 
 More on that: [http://lattes.cnpq.br/4395507396971394](http://lattes.cnpq.br/4395507396971394)
 
