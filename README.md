@@ -18,6 +18,8 @@ AI Engineer with experience in LLM-based agents, real-time computer vision, and 
 
 + 2026–now   AI Engineer · Alvarez & Marsal
              AI agents and analytics solutions for healthcare and logistics clients
++ 2020–now   Researcher · Time Visão
+             Reinforcement Learning, Knowledge Distillation, Computer Vision and LLMs
 + 2024–2026  AI Engineer · WeSafer
              Real-time video analytics: detection, tracking, VLM scene captions
 + 2021–2023  Researcher & Developer · IAUPE
