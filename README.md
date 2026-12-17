@@ -2,7 +2,7 @@
 
 ### Hi, I'm Lucas 👋
 
-**AI Engineer** · MSc candidate at UPE · Machine Learning & Computer Vision  
+**AI Engineer** · MSc in Computer Engineering · Machine Learning & Computer Vision  
 LLMs & Generative AI · Reinforcement Learning & Knowledge Distillation  
 Recife, Brazil 🇧🇷
 
